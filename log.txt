@@ -1,0 +1,15 @@
+new person steve
+warning: steve is sleeping in clothes.
+steve gets into bed and falls asleep.
+ERR: steve tried to sleep while already asleep.
+new person bob
+bob changed, now in clothes.
+bob is in clothes.
+new person joe
+ERR: joe already in clothes.
+joe changed, now in pajamas.
+joe wakes up steve.
+steve gets out of bed.
+joe gets into bed and falls asleep.
+ERR: steve tried to wake up while already woken up.
+joe gets out of bed.
